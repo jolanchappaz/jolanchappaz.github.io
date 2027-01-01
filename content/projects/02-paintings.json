@@ -5,11 +5,31 @@
   "slides": [
     {
       "type": "image",
-      "src": "images/oilpastels_wood.jpg"
+      "src": "images/3-barques_1.jpg"
+    },
+    {
+      "type": "text",
+      "content": "Oil pastels & Acrylic on wood 30x40 cm For all inquiries: <a href=\"mailto:workwithjolan@outlook.com\" target=\"_blank\">workwithjolan@outlook.com</a>"
+    },
+    {
+      "type": "image",
+      "src": "images/3-barques_2.jpg"
+    },
+    {
+      "type": "image",
+      "src": "images/femme-et-3-chevaux_1.jpg"
+    },
+    {
+      "type": "image",
+      "src": "images/femme-et-3-chevaux_2.jpg"
     },
     {
       "type": "text",
       "content": "'Thursdays are for painting' \nOil pastels / Acrylic on wood 10x10 cm \n\nFor all inquiries: <a href=\"mailto:workwithjolan@outlook.com\" target=\"_blank\">workwithjolan@outlook.com</a>"
+    },
+    {
+      "type": "image",
+      "src": "images/oilpastels_wood.jpg"
     },
     {
       "type": "image",
